@@ -1,0 +1,13 @@
+# Virtual environments
+venv/
+.env/
+.prtenv/
+.venv/
+tlaenv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
